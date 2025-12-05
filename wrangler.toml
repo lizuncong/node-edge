@@ -1,0 +1,9 @@
+name = "my-node-middleware"
+main = "edge/middleware.js"
+compatibility_date = "2024-01-01"
+
+# 回源地址：你的 Node 服务公网 IP（或局域网 + 隧道）
+[env.production]
+upstream_protocol = "http"
+#upstream_host = "183.240.99.224:443"   # 改成你实际地址
+UPSTREAM = "https://designed-comp-iowa-packages.trycloudflare.com                              "
