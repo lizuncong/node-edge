@@ -1,4 +1,4 @@
-name = "my-node-middleware"
+name = "nodeedge"
 main = "edge/middleware.js"
 compatibility_date = "2024-01-01"
 
